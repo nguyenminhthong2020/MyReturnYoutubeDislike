@@ -1,0 +1,13 @@
+.myryd-dislike-badge {
+  display:inline-flex;
+  align-items:center;
+  margin-left:8px;
+  padding:5px 8px;
+  border-radius:6px;
+  background: rgba(255,255,255,0.04);
+  color: var(--yt-spec-text-primary);
+  font-size:13px;
+  user-select:none;
+}
+.myryd-dislike-badge .myryd-icon { margin-right:6px; }
+.myryd-dislike-badge .myryd-source { margin-left:8px; opacity:0.85; font-size:11px; color:var(--yt-spec-text-secondary);}

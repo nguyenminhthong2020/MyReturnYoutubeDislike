@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MyReturnYoutubeDislike",
+  "description": "Hiển thị dislike count (dùng Return YouTube Dislike API nếu có) — không có popup.",
+  "version": "1.0.0",
+  "icons": { "48": "icons/icon48.png" },
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://returnyoutubedislikeapi.com/*",
+    "*://*.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/watch*"],
+      "js": ["content-script.js"],
+      "css": ["inject.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
